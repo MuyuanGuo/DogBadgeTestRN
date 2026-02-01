@@ -9,10 +9,11 @@
     "web": "expo start --web"
   },
   "dependencies": {
+    "@react-native-picker/picker": "^2.11.4",
     "@react-three/drei": "^10.7.7",
     "@react-three/fiber": "^9.5.0",
     "@types/three": "^0.182.0",
-    "expo": "~54.0.32",
+    "expo": "~54.0.33",
     "expo-gl": "^16.0.10",
     "expo-status-bar": "~3.0.9",
     "react": "19.1.0",
